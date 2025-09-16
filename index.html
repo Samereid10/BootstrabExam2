@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta
+      name="description"
+      content="This site is my own i am front End developer."
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>bezel</title>
+    <!-------  Link Font Awesome -------->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-------  Link bootstrap -------->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body
+    data-bs-spy="scroll"
+    data-bs-target=".navbar"
+    data-bs-offset="100"
+    tabindex="0"
+  >
+    <!--========= navbar ============= -->
+    <nav class="navbar navbar-expand-lg bg-transparent fixed-top">
+      <div class="container px-5">
+        <!-- Logo -->
+        <div class="logo-image">
+          <a class="navbar-brand" href="#">
+            <img
+              src="images/logo-light.png"
+              class="logo logo-light"
+              alt="logo-light"
+            />
+            <img
+              src="images/logo-dark.png"
+              class="logo logo-dark d-none"
+              alt="logo-dark"
+            />
+          </a>
+        </div>
+
+        <!-- Toggler -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Links -->
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item px-1">
+              <a
+                class="nav-link active fw-semibold"
+                aria-current="page"
+                href="#home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item px-2">
+              <a class="nav-link fw-semibold" href="#about">About</a>
+            </li>
+            <li class="nav-item px-2">
+              <a class="nav-link fw-semibold" href="#team">Team</a>
+            </li>
+            <li class="nav-item px-2">
+              <a class="nav-link fw-semibold" href="#services">Services</a>
+            </li>
+            <li class="nav-item px-2">
+              <a class="nav-link fw-semibold" href="#works">Works</a>
+            </li>
+            <li class="nav-item px-2">
+              <a class="nav-link fw-semibold" href="#pricing">Pricing</a>
+            </li>
+            <li class="nav-item px-2">
+              <a class="nav-link fw-semibold" href="#contact">Contact</a>
+            </li>
+          </ul>
+
+          <!-- Social Media Icons -->
+          <div class="social-icon">
+            <ul class="navbar-nav ps-2">
+              <li class="nav-item d-flex">
+                <a class="nav-link" href="#"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#"><i class="fab fa-twitter"></i></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!--========= navbar ============= -->
+
+    <!--===== Header ======-->
+
+    <section id="home">
+      <div
+        id="carouselExampleIndicators"
+        class="carousel slide only"
+        data-bs-ride="carousel"
+        data-bs-interval="3000"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <header id="Header-one" class="header-one content-center">
+              <div class="content text-center max-width">
+                <h1 class="text-capitalize mb-2">get Awesome</h1>
+                <h4>We are an innovative company making digital stuff.</h4>
+              </div>
+              <div class="mt-4">
+                <button class="btn btn-info read" type="button">
+                  Read more
+                </button>
+                <button class="btn btn-outline-light contact" type="button">
+                  Contact
+                </button>
+              </div>
+            </header>
+          </div>
+          <div class="carousel-item">
+            <header id="Header-two" class="header-two content-center">
+              <div class="content text-center">
+                <h1 class="text-capitalize mb-2">create with bezel</h1>
+                <h4>We help ambitious companies create new value.</h4>
+              </div>
+              <div class="mt-4">
+                <button class="btn btn-info hire" type="button">Hire</button>
+                <button class="btn btn-outline-light services" type="button">
+                  Services
+                </button>
+              </div>
+            </header>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev header-prev"
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true">
+            <i class="fa-solid fa-arrow-left"></i>
+          </span>
+
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next header-nex"
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true">
+            <i class="fa-solid fa-arrow-right"></i>
+          </span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+    <!--===== Header ======-->
+
+    <!-- About-->
+    <section id="about" class="who py-5">
+      <div class="container py-5">
+        <div class="content text-center mb-4">
+          <h6 class="header">Who We Are</h6>
+          <p>
+            We are an innovative company. We develop and
+            <span class="strings">design </span> for
+
+            <br />
+            costumers around the world. Our clients are some of the most
+            forward-looking <br />
+            companies in the world
+          </p>
+          <button type="button" class="btn-custom">Read More</button>
+        </div>
+      </div>
+    </section>
+    <!-- About -->
+
+    <!-- Team -->
+    <section id="team" class="Team py-5">
+      <div class="container py-5">
+        <div class="title text-center py-2 position-relative">
+          <h2 class="heading">Creative Team</h2>
+          <h4 class="description">We are digital thinkers</h4>
+        </div>
+        <div class="row mt-5">
+          <div class="card-item col-12 col-md-6 col-lg-3">
+            <div class="card-image position-relative overflow-hidden">
+              <img src="images/team-1.jpg" alt="member-team" class="w-100" />
+              <div class="layer">
+                <div class="icons">
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <div>
+                  <h4>LUKE CAGE</h4>
+                  <p>Founder & CEO</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-item col-12 col-md-6 col-lg-3">
+            <div class="card-image position-relative overflow-hidden">
+              <img src="images/team-2.jpg" alt="member-team" class="w-100" />
+              <div class="layer">
+                <div class="icons">
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <div>
+                  <h4>Jessica Jones</h4>
+                  <p>Product Designer</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-item col-12 col-md-6 col-lg-3">
+            <div class="card-image position-relative overflow-hidden">
+              <img src="images/team-3.jpg" alt="member-team" class="w-100" />
+              <div class="layer">
+                <div class="icons">
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <div>
+                  <h4>Matt Murdock</h4>
+                  <p>Lead Developer</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-item col-12 col-md-6 col-lg-3">
+            <div class="card-image position-relative overflow-hidden">
+              <img src="images/team-4.jpg" alt="member-team" class="w-100" />
+              <div class="layer">
+                <div class="icons">
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <div>
+                  <h4>Claire Temple</h4>
+                  <p>Sales Manager</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Team -->
+
+    <!-- Services -->
+    <section id="services" class="Services py-5">
+      <div class="container py-5">
+        <div class="row gx-2 gy-4 text-center">
+          <div class="col-12 col-md-4 col-lg-2">
+            <div><h4>Stunning Design</h4></div>
+          </div>
+          <div class="col-12 col-md-4 col-lg-2">
+            <div><h4>Time Saver</h4></div>
+          </div>
+          <div class="col-12 col-md-4 col-lg-2">
+            <div><h4>Clean Code</h4></div>
+          </div>
+          <div class="col-12 col-md-4 col-lg-2">
+            <div><h4>Customizable</h4></div>
+          </div>
+          <div class="col-12 col-md-4 col-lg-2">
+            <div><h4>Perfect Layout</h4></div>
+          </div>
+          <div class="col-12 col-md-4 col-lg-2">
+            <div><h4>Retina Ready</h4></div>
+          </div>
+        </div>
+        <div class="row mt-5 pt-4">
+          <div class="col-lg-4 col-md-12 mb-4">
+            <div class="position-relative d-inline-block heading-wrapper">
+              <h2 class="main-heading">what we do</h2>
+              <span class="background-letter">W</span>
+            </div>
+
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquam
+              ipsam ullam incidunt itaque nemo omnis temporibus totam quibusdam
+              repellat vero, recusandae excepturi dignissimos velit et alias
+              amet, quia facilis perferendis.
+            </p>
+          </div>
+
+          <div class="col-lg-3 offset-lg-2 col-md-6 mb-4">
+            <ul class="list-unstyled">
+              <li>
+                <span class="circle"><i class="fa-solid fa-check"></i></span>
+                <span>Research</span>
+              </li>
+              <li>
+                <span class="circle"><i class="fa-solid fa-check"></i></span>
+                <span>Opportunity Analysis</span>
+              </li>
+              <li>
+                <span class="circle"><i class="fa-solid fa-check"></i></span>
+                <span>Consulting</span>
+              </li>
+              <li>
+                <span class="circle"><i class="fa-solid fa-check"></i></span>
+                <span>Brand Planning</span>
+              </li>
+              <li>
+                <span class="circle"><i class="fa-solid fa-check"></i></span>
+                <span>Customer Support</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4">
+            <ul class="list-unstyled">
+              <li>
+                <span class="circle"><i class="fa-solid fa-check"></i></span>
+                <span> Logo & Branding</span>
+              </li>
+              <li>
+                <span class="circle"><i class="fa-solid fa-check"></i></span>
+                <span>Style guides</span>
+              </li>
+              <li>
+                <span class="circle"><i class="fa-solid fa-check"></i></span>
+                <span> Motion graphics</span>
+              </li>
+              <li>
+                <span class="circle"><i class="fa-solid fa-check"></i></span>
+                <span>UX/UI-design </span>
+              </li>
+              <li>
+                <span class="circle"><i class="fa-solid fa-check"></i></span>
+                <span>Social media design </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Services -->
+
+    <!-- Pricing -->
+    <section id="pricing" class="Pricing py-5 grey-bg">
+      <div class="container pos py-5">
+        <div class="title text-center py-2 position-relative">
+          <h2 class="heading header position-relative">Cheap Prices</h2>
+          <h4 class="description">We provide the best quality.</h4>
+        </div>
+        <div class="section-content overflow-x-hidden">
+          <div class="row">
+            <div class="card-items col-12 col-md-6 col-lg-3">
+              <div class="pricing-table">
+                <div class="pricing-head">
+                  <h4>Starter</h4>
+                </div>
+                <div class="price">
+                  <h2><span>$</span>9</h2>
+                </div>
+                <ul class="features list-unstyled">
+                  <li><span>Unlimited Connections</span></li>
+                  <li>24/7 Support</li>
+                  <li>Full SSL Protection</li>
+                  <li>Unlimited Channels</li>
+                </ul>
+                <div class="pricing-footer">
+                  <a class="btn btn-info btn-color btn-sm btn-shadow" href="#"
+                    >Sign Up</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="card-items col-12 col-md-6 col-lg-3">
+              <div class="pricing-table">
+                <div class="pricing-head">
+                  <h4>Silver</h4>
+                </div>
+                <div class="price">
+                  <h2><span>$</span>19</h2>
+                </div>
+                <ul class="features list-unstyled">
+                  <li><span>Unlimited Connections</span></li>
+                  <li>24/7 Support</li>
+                  <li>Full SSL Protection</li>
+                  <li>Unlimited Channels</li>
+                </ul>
+                <div class="pricing-footer">
+                  <a class="btn btn-info btn-color btn-sm btn-shadow" href="#"
+                    >Sign Up</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="card-items- col-12 col-md-6 col-lg-3">
+              <div class="pricing-table-three">
+                <span class="featured-label">Best Value</span>
+                <div class="pricing-head">
+                  <h4>Gold</h4>
+                </div>
+                <div class="price">
+                  <h2 class="bute-color"><span>$</span>29</h2>
+                </div>
+                <ul class="features list-unstyled">
+                  <li><span>Unlimited Connections</span></li>
+                  <li>24/7 Support</li>
+                  <li>Full SSL Protection</li>
+                  <li>Unlimited Channels</li>
+                </ul>
+                <div class="pricing-footer">
+                  <a class="btn btn-info btn-color btn-sm btn-shadow" href="#"
+                    >Sign Up</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="card-items col-12 col-md-6 col-lg-3">
+              <div class="pricing-table">
+                <div class="pricing-head">
+                  <h4>Platinum</h4>
+                </div>
+                <div class="price">
+                  <h2><span>$</span>49</h2>
+                </div>
+                <ul class="features list-unstyled">
+                  <li><span>Unlimited Connections</span></li>
+                  <li>24/7 Support</li>
+                  <li>Full SSL Protection</li>
+                  <li>Unlimited Channels</li>
+                </ul>
+                <div class="pricing-footer">
+                  <a class="btn btn-info btn-color btn-sm btn-shadow" href="#"
+                    >Sign Up</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Pricing -->
+
+    <!-- Customers -->
+<section id="Customeer" class="customeer"> 
+  <div id="carouselCustomers" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselCustomers" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselCustomers" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+       <section id="Customers" class="customers py-5">
+              <div class="container py-5 text-center">
+                <div style="position: relative; top: 50px">
+                  <span class="head">Happy Customers</span>
+                </div>
+                <div class="my-slider text-center">
+                  <img
+                    src="images/testimonial-1.jpg"
+                    alt="customer-photo"
+                    class=""
+                  />
+                  <div
+                    class="testimonial-content py-5 mx-auto px-5 text-center"
+                  >
+                    <div class="content">
+                      <h5>Marissa mayer</h5>
+                      <span class="testimonial-info">CEO, Yahoo</span>
+                    </div>
+                    <p>
+                      Quo rem cumque facere modi beatae. Deleniti nisi, repellat
+                      quae aspernatur consequatur consequuntur, fugit asperiores
+                      delectus beatae. Quae veniam, quidem cupiditate quia? Ut
+                      iste deleniti.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+      </div>
+      <div class="carousel-item">
+          <section id="Customers" class="customers py-5">
+              <div class="container py-5 text-center">
+                <div style="position: relative; top: 50px">
+                  <span class="head">Happy Customers</span>
+                </div>
+                <div class="my-slider text-center">
+                  <img
+                    src="images/testimonial-2.jpg"
+                    alt="customer-photo"
+                    class=""
+                  />
+                  <div
+                    class="testimonial-content py-5 mx-auto px-5 text-center"
+                  >
+                    <div class="content">
+                      <h5>Mark Zuckerberg</h5>
+                      <span class="testimonial-info">Founder &amp; CEO, Facebook</span>
+                    </div>
+                    <p>
+                      Quo rem cumque facere modi beatae. Deleniti nisi, repellat
+                      quae aspernatur consequatur consequuntur, fugit asperiores
+                      delectus beatae. Quae veniam, quidem cupiditate quia? Ut
+                      iste deleniti.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+      </div>
+    </div>
+    <button class="carousel-control-prev custom-control" type="button" data-bs-target="#carouselCustomers" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true">
+        <i class="fa-solid fa-arrow-left"></i>
+      </span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next custom-control" type="button" data-bs-target="#carouselCustomers" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true">
+        <i class="fa-solid fa-arrow-right"></i>
+      </span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</section>
+
+
+    <!-- Customers -->
+
+    <section id="contact" class="Contact">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+            <div class="map-container" style="height: 100%; min-height: 400px">
+              <iframe
+                src="https://www.google.com/maps?q=New+York&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                style="border: 0; width: 100%; height: 100%"
+                allowfullscreen
+              >
+              </iframe>
+            </div>
+          </div>
+          <div class="col-12 col-lg-5 ms-5 py-5">
+            <h2 class="main-head position-relative fw-bold">Get In Touch</h2>
+            <p>Let's work together.</p>
+            <form>
+              <div class="mb-3">
+                <label class="form-label">Your Name</label>
+                <input type="text" class="form-control-black" />
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Your Email</label>
+                <input type="email" class="form-control-black" />
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Phone Number</label>
+                <input type="text" class="form-control-black" />
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Your Message</label>
+                <textarea class="form-control-black" rows="4"></textarea>
+              </div>
+              <button type="submit" class="btn btn-info text-white">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      window.addEventListener("scroll", function () {
+        const navbar = document.querySelector(".navbar");
+        const logoLight = document.querySelector(".logo-light");
+        const logoDark = document.querySelector(".logo-dark");
+
+        if (window.scrollY > 50) {
+          navbar.classList.add("scrolled");
+          logoLight.classList.add("d-none");
+          logoDark.classList.remove("d-none");
+        } else {
+          navbar.classList.remove("scrolled");
+          logoLight.classList.remove("d-none");
+          logoDark.classList.add("d-none");
+        }
+      });
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const headings = document.querySelectorAll("#services h4");
+        const leftBlockWrapper = document.querySelector(".heading-wrapper");
+        const leftBlockParagraph = document.querySelector("#services p");
+        const rightLists = document.querySelectorAll("#services ul");
+
+        headings.forEach((h) => h.classList.add("fade-in-up"));
+        leftBlockWrapper.classList.add("slide-left");
+        leftBlockParagraph.classList.add("slide-left");
+        rightLists.forEach((list) => list.classList.add("slide-right"));
+
+        setTimeout(() => {
+          headings.forEach((h, index) => {
+            setTimeout(() => {
+              h.classList.add("show");
+            }, index * 300);
+          });
+
+          setTimeout(() => {
+            leftBlockWrapper.classList.add("show");
+          }, headings.length * 300 + 300);
+
+          setTimeout(() => {
+            leftBlockParagraph.classList.add("show");
+          }, headings.length * 300 + 600);
+
+          setTimeout(() => {
+            rightLists.forEach((list, index) => {
+              setTimeout(() => {
+                list.classList.add("show");
+              }, index * 300);
+            });
+          }, headings.length * 300 + 1000);
+        }, 500);
+      });
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const cards = document.querySelectorAll("#team .card-item");
+
+        cards.forEach((card) => card.classList.remove("show"));
+
+        setTimeout(() => {
+          cards.forEach((card, index) => {
+            setTimeout(() => {
+              card.classList.add("show");
+            }, index * 400);
+          });
+        }, 500);
+      });
+    </script>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
